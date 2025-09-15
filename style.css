@@ -1,0 +1,11 @@
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7;
+            color: #333;
+        }
+        .hero {
+            background-image: url("https://media.istockphoto.com/id/2175079600/photo/different-female-shoes-abstract-arrangement-on-beige-carpet-flooring-fashion-shopping.webp?a=1&b=1&s=612x612&w=0&k=20&c=NAwagDCirr8DpSAvkkyaCm4-BcwD_8Y_ZZ4peegOJNU=");
+            background-position: center;
+            background-size: cover;
+        }
